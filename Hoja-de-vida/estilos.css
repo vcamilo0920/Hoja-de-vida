@@ -1,0 +1,200 @@
+/* ===== GENERAL ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #696969;
+  color: #e0e0e0;
+  margin: 0;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+/* ===== NAVBAR FIJA ELEGANTE ===== */
+.navbar {
+  position: fixed;           /* 🔹 Se mantiene visible al hacer scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #111;    /* Conserva tu fondo original */
+  display: flex;
+  flex-direction: column;    /* Mantiene el logo arriba y los enlaces abajo */
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  border-bottom: 2px solid #00aaff; /* 🔹 línea inferior elegante */
+}
+
+/* Logo */
+.logo {
+  color: #00aaff;
+  font-size: 1.8em;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px; /* 🔹 mantiene la separación del menú */
+}
+
+/* Lista del menú */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #00aaff;
+}
+
+
+.navbar a:hover {
+  color: #00aaff;
+}
+
+/* ===== HEADER ===== */
+
+.header {
+  text-align: center;
+  margin-top: 100px; /* 🔹 Empuja el header hacia abajo */
+  padding: 80px 20px 60px;
+  background: linear-gradient(145deg, #0f2027, #203a43, #2c5364);
+}
+
+
+.foto-perfil {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid #00aaff;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.header h2 {
+  font-weight: 400;
+  color: #00aaff;
+  margin-bottom: 15px;
+}
+
+.header p {
+  max-width: 700px;
+  margin: auto;
+  color: #ccc;
+}
+
+/* ===== SECCIONES ===== */
+main {
+  padding: 40px 10%;
+}
+
+section {
+  background-color: #141414;
+  margin-bottom: 30px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0, 170, 255, 0.2);
+}
+
+h3 {
+  color: #00aaff;
+  border-bottom: 2px solid #00aaff;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* ===== TABLAS ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #333;
+}
+
+th {
+  background-color: #00aaff;
+  color: #fff;
+}
+
+/* ===== CURSOS ===== */
+.habilidades-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  background-color: #00aaff;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.skill:hover {
+  background-color: #0088cc;
+  transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(145deg, #0f2027, #203a43, #2c5364);
+  color: #888;
+  font-size: 0.9em;
+}
+/* ===== BOTÓN VOLVER ARRIBA ===== */
+#btnSubir {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #00aaff;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5em;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 999;
+}
+
+/* Efectos */
+#btnSubir:hover {
+  background-color: #0088cc;
+  transform: scale(1.1);
+}
+
+/* Mostrar el botón cuando se hace scroll */
+#btnSubir.mostrar {
+  opacity: 1;
+  visibility: visible;
+}
